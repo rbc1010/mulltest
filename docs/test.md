@@ -1,4 +1,4 @@
 ---
 title: Search
-nav_order: 1
+nav_order: 7
 ---
