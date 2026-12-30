@@ -5,4 +5,69 @@ theme: just-the-docs
 url: https://rbc1010.github.io/mull
 
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  Mull Repository: github 주소
+
+
+
+
+
+
+lang: ko                     # HTML 언어 속성 (기본 en-US)
+color_scheme: light          # "light" (기본), "dark", 또는 커스텀 스킴 이름
+logo: "/assets/images/logo.png"        # 제목 대신 로고 표시 (선택)
+favicon_ico: "/assets/images/favicon.ico"
+
+# 검색 설정
+search_enabled: true
+search:
+  heading_level: 2           # 검색 인덱싱을 나눌 제목 깊이 (1~6)
+  previews: 3                # 검색 결과당 미리보기 개수
+  button: false              # 우측 하단 플로팅 검색 버튼 표시 여부
+  focus_shortcut_key: 'k'    # Ctrl+K (Mac: Cmd+K)로 검색창 포커스
+
+# 코드 & 다이어그램 & 편의 기능
+enable_copy_code_button: true  # 코드 블록 우측 상단 복사 버튼
+heading_anchors: true          # 제목에 마우스 올리면 링크(#) 아이콘 표시
+back_to_top: true              # 페이지 하단에 맨 위로 이동 링크 표시
+back_to_top_text: "맨 위로"
+
+mermaid:
+  version: "10.9.1"            # 코드 블록(```mermaid)으로 다이어그램 렌더링 활성화
+
+# 강조 박스(Callouts) 정의
+callouts:
+  note:
+    title: Note
+    color: purple
+  important:
+    title: Important
+    color: blue
+  warning:
+    title: Warning
+    color: red
+  highlight:
+    color: yellow
+
+# 우측 상단 보조 링크 새 탭 열기
+aux_links_new_tab: true
+
+# 좌측 사이드바 하단 외부 링크
+nav_external_links:
+  - title: 내 GitHub
+    url: https://github.com/내아이디
+
+# 문서 하단 수정일 및 GitHub 편집 링크
+last_edit_timestamp: true
+last_edit_time_format: "%Y-%m-%d"
+gh_edit_link: true
+gh_edit_link_text: "GitHub에서 수정하기"
+gh_edit_repository: "https://github.com/내아이디/레포이름"
+gh_edit_branch: "main"
+
+# docs 폴더 안의 모든 .md 파일에 layout: default 자동 적용 (매번 안 써도 됨)
+defaults:
+  - scope:
+      path: "docs"
+      type: "pages"
+    values:
+      layout: "default"
