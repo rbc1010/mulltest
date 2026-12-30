@@ -1,4 +1,5 @@
 ---
-title: Search
-nav_order: 7
+title: 메일 정리 
+
+nav_order: 2
 ---
