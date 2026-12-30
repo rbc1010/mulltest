@@ -1,0 +1,64 @@
+// 바둑판(Grid) 컨테이너
+.site-grid {
+  display: grid;
+  // 화면 크기에 맞춰 한 줄에 자동 배치 (카드 최소 너비 150px)
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+// 개별 사이트 카드
+.site-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1.25rem 1rem;
+  border-radius: 12px;
+  background-color: $sidebar-color;
+  border: 1px solid $border-color;
+  color: $body-heading-color !important;
+  text-align: center;
+  text-decoration: none !important;
+  background-image: none !important; // Just the Docs 기본 링크 밑줄 제거
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+
+  // 로고 이미지
+  img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+  }
+
+  // 사이트 이름
+  .site-name {
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1.3;
+  }
+
+  // 짧은 설명 (선택)
+  .site-desc {
+    font-size: 0.78rem;
+    color: $body-text-color;
+    line-height: 1.3;
+  }
+
+  // 마우스 올렸을 때 반응 (Hover)
+  &:hover {
+    transform: translateY(-4px); // 살짝 떠오르는 효과
+    border-color: $link-color;   // 테두리 강조
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+
+    img {
+      transform: scale(1.1);     // 로고 살짝 확대
+    }
+  }
+
+  // 클릭할 때 눌리는 느낌
+  &:active {
+    transform: translateY(-1px);
+  }
+}
