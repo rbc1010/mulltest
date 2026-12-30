@@ -8,14 +8,10 @@ aux_links:
   Mull Repository: github 주소
 
 
-
-
-
-
 lang: ko                     # HTML 언어 속성 (기본 en-US)
 color_scheme: light          # "light" (기본), "dark", 또는 커스텀 스킴 이름
-logo: "/assets/images/logo.png"        # 제목 대신 로고 표시 (선택)
-favicon_ico: "/assets/images/favicon.ico"
+#logo: "/assets/images/logo.png"        # 제목 대신 로고 표시 (선택)
+#favicon_ico: "/assets/images/favicon.ico" #탭 등에 보이는 작은 아이콘
 
 # 검색 설정
 search_enabled: true
@@ -53,8 +49,10 @@ aux_links_new_tab: true
 
 # 좌측 사이드바 하단 외부 링크
 nav_external_links:
-  - title: 내 GitHub
-    url: https://github.com/내아이디
+  - title: 링크1
+    url: 주소
+  - title: 링크2
+    url: 주소
 
 # 문서 하단 수정일 및 GitHub 편집 링크
 last_edit_timestamp: true
