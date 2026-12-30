@@ -1,5 +1,5 @@
 ---
-title: 메일 정리 
+title: 메일 이력
 
 nav_order: 2
 ---
